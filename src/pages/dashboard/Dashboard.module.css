@@ -2,3 +2,13 @@
     width: 100%;
     height: 100vh;
 }
+
+.file {
+    background-color: var(--cl1);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding-bottom: 1rem;
+}

@@ -106,6 +106,7 @@ export default function Katalog() {
       {selectedItem && (
         <Modals item={selectedItem} onClose={() => setSelectedItem(null)} />
       )}
+      
     </div>
   );
 }
